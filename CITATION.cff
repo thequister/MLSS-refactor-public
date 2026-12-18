@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the book and this repository."
+type: software
+title: "Maximum Likelihood for Social Science: Modernized R and Python Code"
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+authors:
+  - family-names: Ahlquist
+    given-names: John S.
+  - name: "Claude Code (Anthropic), using Claude Sonnet and Claude Opus"
+preferred-citation:
+  type: book
+  title: "Maximum Likelihood for Social Science: Strategies for Analysis"
+  authors:
+    - family-names: Ward
+      given-names: Michael D.
+    - family-names: Ahlquist
+      given-names: John S.
+  publisher:
+    name: Cambridge University Press
+  year: 2018
+  isbn: "9781107185821"
+  collection-title: "Analytical Methods for Social Research"

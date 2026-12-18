@@ -1,0 +1,21 @@
+# Data are not distributed: ignore everything in data/ except its README
+data/*
+!data/README.md
+
+# Generated output: ignore everything in output/ except the placeholder
+output/*
+!output/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# macOS
+.DS_Store

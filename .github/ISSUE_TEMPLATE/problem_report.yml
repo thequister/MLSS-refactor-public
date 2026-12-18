@@ -1,0 +1,83 @@
+name: Problem report
+description: Report a script that fails or gives results that do not match the book.
+title: "[Ch ]: "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please check that you ran the script
+        from the repository root and that the data files are in place as
+        described in `data/README.md`.
+
+  - type: dropdown
+    id: chapter
+    attributes:
+      label: Chapter
+      options:
+        - "1"
+        - "2"
+        - "3"
+        - "4"
+        - "5"
+        - "6"
+        - "8"
+        - "9"
+        - "10"
+        - "11"
+        - "12"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - R
+        - Python
+        - Both
+    validations:
+      required: true
+
+  - type: input
+    id: script
+    attributes:
+      label: Script name
+      placeholder: e.g. python/ch03_python.py
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and paste the full error message.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: For example, the table or figure number in the book and the value you expected.
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: e.g. macOS 15, Windows 11, Ubuntu 24.04
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: R sessionInfo() or Python version
+      description: For R, paste the output of `sessionInfo()`. For Python, paste the output of `python --version` and `pip list`.
+      render: text
+    validations:
+      required: false

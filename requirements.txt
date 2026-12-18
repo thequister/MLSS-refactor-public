@@ -1,0 +1,20 @@
+# Python requirements for the scripts in python/
+# Tested with Python 3.13.9. Versions are pinned to the tested environment.
+#
+# Install (from the repository root, ideally inside a virtual environment):
+#   python -m pip install -r requirements.txt
+
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3
+statsmodels==0.14.5
+patsy==1.0.1
+scikit-learn==1.7.2
+matplotlib==3.10.6
+lifelines==0.30.3
+pyreadstat==1.3.5
+pyreadr==0.5.9
+gcimpute==0.0.4
+missingno==0.5.2
+# xlrd is not imported directly; pandas needs it to read the .xls file in Chapter 12.
+xlrd==2.0.2
