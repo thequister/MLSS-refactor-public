@@ -5,6 +5,7 @@ title: "Maximum Likelihood for Social Science: Modernized R and Python Code"
 version: 1.0.0
 date-released: 2026-12-18
 license: MIT
+repository-code: "https://github.com/thequister/MLSS-refactor-public"
 authors:
   - family-names: Ahlquist
     given-names: John S.
